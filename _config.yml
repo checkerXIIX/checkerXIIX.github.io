@@ -1,0 +1,25 @@
+title: Jakob Stadelmann
+description: Software engineer working on the correctness of distributed systems, with formal methods and AI agents.
+author: Jakob Stadelmann
+
+# Change these two once you know your GitHub username / domain.
+# For https://USERNAME.github.io leave baseurl empty.
+url: "https://USERNAME.github.io"
+baseurl: ""
+
+# Links shown in the header and footer. Leave a value empty ("") to hide it.
+links:
+  github: "https://github.com/USERNAME"
+  linkedin: "https://www.linkedin.com/in/jakob-stadelmann-228745308"
+  email: "jakob.stadelmann@gmail.com"
+
+permalink: /blog/:year/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+exclude:
+  - README.md
+  - preview.py
+  - _preview

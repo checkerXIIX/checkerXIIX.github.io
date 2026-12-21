@@ -1,0 +1,20 @@
+---
+layout: default
+title: Writing
+permalink: /blog/
+---
+
+<h1>Writing</h1>
+
+{% if site.posts.size > 0 %}
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li>
+    <span class="post-date">{{ post.date | date: "%b %Y" }}</span>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="muted">Nothing here yet. The first post, on why specifications become the code we own once AI writes most of it, is on its way.</p>
+{% endif %}

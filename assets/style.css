@@ -1,0 +1,181 @@
+:root {
+  --bg: #fbfaf7;
+  --text: #1d1f24;
+  --muted: #5f6470;
+  --rule: #e3e0d8;
+  --accent: #1f3b8c;
+  --code-bg: #f0eee8;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+  --mono: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171c;
+    --text: #e6e4df;
+    --muted: #9a9ea8;
+    --rule: #2c2f37;
+    --accent: #9db4ff;
+    --code-bg: #1f2229;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.site-header, main, .site-footer {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding-top: 40px;
+  padding-bottom: 8px;
+  font-family: var(--sans);
+}
+
+.site-name {
+  font-weight: 650;
+  font-size: 17px;
+  color: var(--text);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+
+.site-header nav { display: flex; gap: 20px; font-size: 15px; }
+.site-header nav a { color: var(--muted); text-decoration: none; }
+.site-header nav a:hover { color: var(--accent); }
+
+main { padding-top: 40px; padding-bottom: 64px; }
+
+h1, h2, h3 {
+  font-family: var(--sans);
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+h1 { font-size: 30px; margin: 0 0 24px; }
+h2 { font-size: 20px; margin: 44px 0 12px; }
+h3 { font-size: 17px; margin: 32px 0 8px; }
+
+p { margin: 0 0 18px; }
+
+.lead {
+  font-size: 24px;
+  line-height: 1.45;
+  margin-bottom: 32px;
+}
+
+a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+
+ul { padding-left: 22px; margin: 0 0 18px; }
+li { margin-bottom: 6px; }
+
+code {
+  font-family: var(--mono);
+  font-size: 0.85em;
+  background: var(--code-bg);
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+pre {
+  font-family: var(--mono);
+  font-size: 15px;
+  line-height: 1.5;
+  background: var(--code-bg);
+  padding: 16px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+pre code { background: none; padding: 0; font-size: inherit; }
+
+img { max-width: 100%; height: auto; }
+
+blockquote {
+  margin: 0 0 18px;
+  padding-left: 18px;
+  border-left: 3px solid var(--rule);
+  color: var(--muted);
+}
+
+hr { border: 0; border-top: 1px solid var(--rule); margin: 40px 0; }
+
+.muted { color: var(--muted); }
+
+/* Writing list */
+.post-list { list-style: none; padding: 0; }
+.post-list li {
+  display: flex;
+  gap: 20px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.post-date {
+  flex: 0 0 80px;
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--muted);
+  padding-top: 4px;
+}
+
+/* Posts */
+.post-meta {
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.post-subtitle { font-size: 21px; color: var(--muted); margin-top: -12px; }
+.back { font-family: var(--sans); font-size: 15px; }
+
+/* Publications */
+.pub { padding: 4px 0 20px; border-bottom: 1px solid var(--rule); margin-bottom: 24px; }
+.pub p { margin-bottom: 6px; }
+.pub-title { font-family: var(--sans); font-weight: 600; font-size: 18px; line-height: 1.35; }
+.pub-title a { color: var(--text); text-decoration: none; }
+.pub-title a:hover { color: var(--accent); }
+.pub-authors, .pub-venue, .pub-links { font-family: var(--sans); font-size: 15px; color: var(--muted); }
+.pub-summary { font-size: 17px; margin-top: 10px; }
+
+/* Footer */
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+  padding-top: 20px;
+  padding-bottom: 48px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--muted);
+}
+.footer-links { display: flex; gap: 16px; }
+.footer-links a { color: var(--muted); text-decoration: none; }
+.footer-links a:hover { color: var(--accent); }
+
+@media (max-width: 520px) {
+  body { font-size: 18px; }
+  .site-header { padding-top: 24px; }
+  main { padding-top: 28px; }
+  h1 { font-size: 26px; }
+  .lead { font-size: 21px; }
+  .post-list li { flex-direction: column; gap: 2px; }
+}
